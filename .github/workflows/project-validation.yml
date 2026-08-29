@@ -1,0 +1,40 @@
+name: Sunrise Dental Clinic Project Validation
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
+
+jobs:
+  validate-project:
+    name: Validate Project Structure
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Java source directory
+        run: test -d src/java
+
+      - name: Verify web application directory
+        run: test -d web
+
+      - name: Verify NetBeans build file
+        run: test -f build.xml
+
+      - name: Verify JUnit test directory
+        run: test -d test
+
+      - name: Verify Playwright test project
+        run: |
+          test -d playwright-tests/tests
+          test -f playwright-tests/package.json
+          test -f playwright-tests/playwright.config.js
+
+      - name: Project validation completed
+        run: echo "Sunrise Dental Clinic project structure validated successfully."
