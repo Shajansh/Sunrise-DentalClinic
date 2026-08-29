@@ -1,0 +1,34 @@
+# NetBeans generated files
+/build/
+/dist/
+
+# NetBeans private settings
+/nbproject/private/
+
+# Compiled Java files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment / secret files
+.env
+.env.*
+*.env
+
+# Temporary files
+*.tmp
+*.temp
