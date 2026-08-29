@@ -130,3 +130,19 @@ Git and GitHub are used for source code management, version tracking and maintai
 
 Developed as the Sunrise Dental Clinic Management System software development project.
 
+
+
+\## Repository Structure
+
+
+
+\- `src/` - Java source files
+
+\- `web/` - JSP pages and web resources
+
+\- `test/` - JUnit test classes
+
+\- `playwright-tests/` - Playwright end-to-end automated tests
+
+\- `nbproject/` - NetBeans project configuration
+
